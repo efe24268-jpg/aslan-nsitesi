@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komik Seçim</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #fff4d6;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    button {
+      margin: 10px;
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 10px;
+      background: #ff8c42;
+      color: white;
+      font-size: 17px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #e96f25;
+    }
+
+    img {
+      display: none;
+      max-width: 90%;
+      max-height: 450px;
+      margin: 25px auto 0;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>arda mı mal derin mi ?</h1>
+  <p>Seçeneklerden birine bas ve kaderinle yüzleş.</p>
+
+  <button onclick="fotoGoster('foto1')">Birinci seçenek</button>
+  <button onclick="fotoGoster('foto2')">İkinci seçenek</button>
+
+  <div>
+    <img id="foto1" src="foto1.png" alt="derin mal">
+    <img id="foto2" src="foto2.png" alt="arda mal">
+  </div>
+
+  <script>
+    function fotoGoster(secim) {
+      document.getElementById("foto1").style.display = "none";
+      document.getElementById("foto2").style.display = "none";
+      document.getElementById(secim).style.display = "block";
+    }
+  </script>
+</body>
+</html>
